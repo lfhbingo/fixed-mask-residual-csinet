@@ -1,0 +1,9 @@
+scenario,ratio,method,k_per_ch,new_size,code_dim,flops_m,nmse_db,params,best_val_nmse,checkpoint
+indoor,1/4,Fixed-mask Residual CsiNet,1024,32,512,10.83,-46.4626,2103120,-46.4888,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_indoor_1-4_K2048_M512.pt
+indoor,1/16,Fixed-mask Residual CsiNet,256,16,128,1.921,-38.9377,135120,-38.9396,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_indoor_1-16_K512_M128.pt
+indoor,1/32,Fixed-mask Residual CsiNet,128,12,64,1.007,-34.8242,40624,-34.8243,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_indoor_1-32_K256_M64.pt
+indoor,1/64,Fixed-mask Residual CsiNet,64,8,32,0.431,-32.0015,11760,-32.016,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_indoor_1-64_K128_M32.pt
+outdoor,1/4,Fixed-mask Residual CsiNet,1024,32,512,10.83,-34.2579,2103120,-34.2579,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_outdoor_1-4_K2048_M512.pt
+outdoor,1/16,Fixed-mask Residual CsiNet,256,16,128,1.921,-29.4489,135120,-29.4491,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_outdoor_1-16_K512_M128.pt
+outdoor,1/32,Fixed-mask Residual CsiNet,128,12,64,1.007,-26.853,40624,-26.8532,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_outdoor_1-32_K256_M64.pt
+outdoor,1/64,Fixed-mask Residual CsiNet,64,8,32,0.431,-26.5824,11760,-26.5825,D:\codex\NAECON2026\2026_NAECON_CSI_2_Page\fixed_mask_residual\checkpoints\fmr_outdoor_1-64_K128_M32.pt

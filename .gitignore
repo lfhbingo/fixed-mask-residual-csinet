@@ -1,0 +1,17 @@
+# Dataset (not redistributable)
+data/
+*.mat
+
+# Checkpoints (large binary files — use releases or LFS)
+checkpoints/*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
