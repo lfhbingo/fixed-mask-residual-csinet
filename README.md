@@ -1,8 +1,8 @@
-# Fixed-Mask Residual CsiNet for CSI Feedback in Massive MIMO
+# Sparse Residual Component Selection for Low-Complexity CSI Feedback in Massive MIMO
 
 Official implementation of the paper:
 
-> **Fixed-Mask Residual CsiNet: Low-Complexity CSI Feedback in Massive MIMO**  
+> **Sparse Residual Component Selection for Low-Complexity CSI Feedback in Massive MIMO**  
 > NAECON 2026
 
 ---
@@ -125,8 +125,8 @@ To evaluate a specific checkpoint, load it inside `train_fixed_mask_residual_csi
 If you use this code, please cite:
 
 ```bibtex
-@inproceedings{li2026fixedmask,
-  title     = {Fixed-Mask Residual {CsiNet}: Low-Complexity {CSI} Feedback in Massive {MIMO}},
+@inproceedings{li2026sparse,
+  title     = {Sparse Residual Component Selection for Low-Complexity {CSI} Feedback in Massive {MIMO}},
   booktitle = {Proc. IEEE NAECON},
   year      = {2026}
 }
